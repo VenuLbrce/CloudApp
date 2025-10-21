@@ -1,0 +1,6 @@
+env/                 # Your virtual environment folder
+*.pyc                # Compiled Python files
+__pycache__/         # Python cache directories
+db.sqlite3           # Local SQLite database
+/staticfiles         # Collected static files (generated during deploy)
+.env                  # Environment variables file
